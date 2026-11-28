@@ -224,8 +224,8 @@ python src/test_models.py
 - [x] Phase 1 — Environment Setup (Complete)
 - [x] Phase 2 — Dataset Analysis & Preprocessing (Complete)
 - [x] Phase 3 — Deep Learning Model Implementation (Complete)
-- [ ] Phase 4 — Model Training & Evaluation (Simple RNN, LSTM, GRU)
-- [ ] Phase 5 — Visualization, Error Analysis & Streamlit Dashboard
+- [x] Phase 4 — Model Training & Evaluation (Simple RNN, LSTM, GRU) (Complete)
+- [x] Phase 5 — Visualization, Error Analysis & Gradio Dashboard (Complete)
 
 ## License
 
