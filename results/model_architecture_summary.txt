@@ -1,0 +1,61 @@
+===========================================================================
+  WEATHER FORECASTING RNN - ARCHITECTURE COMPARISON SUMMARY
+===========================================================================
+
+Configuration: input_size=14, seq_len=24, hidden_size=64, num_layers=2, dropout=0.2
+
+model_name architecture  input_features  sequence_length  hidden_size  num_layers  output_size  dropout  trainable_parameters  total_parameters
+Simple RNN          RNN              14               24           64           2            1      0.2                 13505             13505
+      LSTM         LSTM              14               24           64           2            1      0.2                 53825             53825
+       GRU          GRU              14               24           64           2            1      0.2                 40385             40385
+
+=================================================================
+  Model Summary: SIMPLE RNN
+=================================================================
+  Architecture Class:      SimpleRNNModel
+  Input Features:          14
+  Sequence Length:         24 timesteps
+  Recurrent Hidden Size:   64
+  Recurrent Layers:        2
+  Output Dimension:        1
+  Dropout Probability:     0.2
+  Target Device:           cpu
+-----------------------------------------------------------------
+  Trainable Parameters:    13,505
+  Non-trainable Params:    0
+  Total Parameters:        13,505
+=================================================================
+
+=================================================================
+  Model Summary: LSTM
+=================================================================
+  Architecture Class:      LSTMModel
+  Input Features:          14
+  Sequence Length:         24 timesteps
+  Recurrent Hidden Size:   64
+  Recurrent Layers:        2
+  Output Dimension:        1
+  Dropout Probability:     0.2
+  Target Device:           cpu
+-----------------------------------------------------------------
+  Trainable Parameters:    53,825
+  Non-trainable Params:    0
+  Total Parameters:        53,825
+=================================================================
+
+=================================================================
+  Model Summary: GRU
+=================================================================
+  Architecture Class:      GRUModel
+  Input Features:          14
+  Sequence Length:         24 timesteps
+  Recurrent Hidden Size:   64
+  Recurrent Layers:        2
+  Output Dimension:        1
+  Dropout Probability:     0.2
+  Target Device:           cpu
+-----------------------------------------------------------------
+  Trainable Parameters:    40,385
+  Non-trainable Params:    0
+  Total Parameters:        40,385
+=================================================================

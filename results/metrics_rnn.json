@@ -1,0 +1,24 @@
+{
+  "model_name": "rnn",
+  "parameters": {
+    "total_params": 13505,
+    "trainable_params": 13505
+  },
+  "best_epoch": 10,
+  "best_val_loss_scaled": 0.00012795483636099644,
+  "training_time_sec": 359.42301845550537,
+  "test_metrics": {
+    "MAE": 0.4367,
+    "RMSE": 0.6181,
+    "MSE": 0.382,
+    "R2": 0.9937,
+    "mape_exclusion_note": "MAPE is excluded because temperatures near 0 \u00b0C cause division by zero / extreme distortion."
+  },
+  "validation_metrics": {
+    "MAE": 0.451,
+    "RMSE": 0.6592,
+    "MSE": 0.4346,
+    "R2": 0.9927,
+    "mape_exclusion_note": "MAPE is excluded because temperatures near 0 \u00b0C cause division by zero / extreme distortion."
+  }
+}

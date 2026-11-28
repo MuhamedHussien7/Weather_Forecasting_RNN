@@ -1,0 +1,4 @@
+model_name,architecture,input_features,sequence_length,hidden_size,num_layers,output_size,dropout,trainable_parameters,total_parameters
+Simple RNN,RNN,14,24,64,2,1,0.2,13505,13505
+LSTM,LSTM,14,24,64,2,1,0.2,53825,53825
+GRU,GRU,14,24,64,2,1,0.2,40385,40385

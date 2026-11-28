@@ -1,0 +1,5 @@
+model_name,architecture,parameters,test_mae_degC,test_rmse_degC,test_mse_degC,test_r2,val_mae_degC,val_rmse_degC,val_r2,best_epoch,best_val_loss_scaled,training_time_sec
+Persistence Baseline,Naive Baseline,0,0.6415,0.8999,0.8099,0.9866,0.6827,0.9657,0.9844,0,0.00027554482221603394,0.0
+RNN,RNN,13505,0.4367,0.6181,0.382,0.9937,0.451,0.6592,0.9927,10,0.000128,359.42
+LSTM,LSTM,53825,0.4408,0.6105,0.3728,0.9938,0.4543,0.6467,0.993,40,0.000123,1985.4
+GRU,GRU,40385,0.4383,0.6133,0.3761,0.9938,0.4562,0.6535,0.9929,44,0.000126,2371.78

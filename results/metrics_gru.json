@@ -1,0 +1,24 @@
+{
+  "model_name": "gru",
+  "parameters": {
+    "total_params": 40385,
+    "trainable_params": 40385
+  },
+  "best_epoch": 44,
+  "best_val_loss_scaled": 0.0001257358586564916,
+  "training_time_sec": 2371.776285648346,
+  "test_metrics": {
+    "MAE": 0.4383,
+    "RMSE": 0.6133,
+    "MSE": 0.3761,
+    "R2": 0.9938,
+    "mape_exclusion_note": "MAPE is excluded because temperatures near 0 \u00b0C cause division by zero / extreme distortion."
+  },
+  "validation_metrics": {
+    "MAE": 0.4562,
+    "RMSE": 0.6535,
+    "MSE": 0.4271,
+    "R2": 0.9929,
+    "mape_exclusion_note": "MAPE is excluded because temperatures near 0 \u00b0C cause division by zero / extreme distortion."
+  }
+}

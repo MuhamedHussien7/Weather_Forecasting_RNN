@@ -1,0 +1,24 @@
+{
+  "model_name": "lstm",
+  "parameters": {
+    "total_params": 53825,
+    "trainable_params": 53825
+  },
+  "best_epoch": 40,
+  "best_val_loss_scaled": 0.0001231232962295921,
+  "training_time_sec": 1985.3984594345093,
+  "test_metrics": {
+    "MAE": 0.4408,
+    "RMSE": 0.6105,
+    "MSE": 0.3728,
+    "R2": 0.9938,
+    "mape_exclusion_note": "MAPE is excluded because temperatures near 0 \u00b0C cause division by zero / extreme distortion."
+  },
+  "validation_metrics": {
+    "MAE": 0.4543,
+    "RMSE": 0.6467,
+    "MSE": 0.4182,
+    "R2": 0.993,
+    "mape_exclusion_note": "MAPE is excluded because temperatures near 0 \u00b0C cause division by zero / extreme distortion."
+  }
+}
